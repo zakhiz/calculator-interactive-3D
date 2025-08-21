@@ -1,0 +1,24 @@
+{
+  "name": "blender",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Jimmy Sebastian Higa Ramirez",
+  "license":"Apache-2.0",
+  "files": ["dist", "README.md", "LICENSE", "NOTICE"],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/three": "^0.178.1",
+    "three": "^0.178.0",
+    "three-stdlib": "^2.36.0",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "vite": "^7.0.4"
+  }
+}

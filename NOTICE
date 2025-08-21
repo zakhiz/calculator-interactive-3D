@@ -1,0 +1,9 @@
+Calculator interactive 3d
+
+Copyright (c) 2025 Jimmy Sebastian Higa Ramirez
+
+This product includes software developed by Jimmy Sebastian Higa Ramirez.
+
+Third-party notices:
+- three.js — (c) Mr.doob & contributors. Licensed under MIT.
+- three/examples (GLTFLoader, OrbitControls) — MIT License.
